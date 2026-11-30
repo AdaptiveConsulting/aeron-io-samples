@@ -1,9 +1,9 @@
 ARG REPO_NAME=docker.io/
-ARG IMAGE_NAME=azul/zulu-openjdk-debian
-ARG IMAGE_TAG=21
+ARG IMAGE_NAME=library/azul-zulu
+ARG IMAGE_TAG=21-headless-debian13
 FROM ${REPO_NAME}${IMAGE_NAME}:${IMAGE_TAG} AS base
 
-ARG AERON_VERSION=1.52.1
+ARG AERON_VERSION=1.54.3
 
 ENV DEBIAN_FRONTEND=noninteractive
 
