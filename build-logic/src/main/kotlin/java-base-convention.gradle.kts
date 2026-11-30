@@ -28,6 +28,10 @@ java {
     }
 }
 
+tasks.withType<JavaCompile>().configureEach {
+    options.setDeprecation(true)
+}
+
 // Reproducible Builds
 tasks.withType<AbstractArchiveTask>().configureEach {
     isPreserveFileTimestamps = false
