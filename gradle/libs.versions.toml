@@ -1,6 +1,6 @@
 [versions]
 # update AERON_VERSION in docker/Dockerfile too
-aeronVersion = "1.54.3"
+aeronVersion = "1.54.4"
 aeronClusterStandbyVersion = "1.54.3"
 agronaVersion = "2.7.2"
 checkstyleVersion = "14.4.0"
